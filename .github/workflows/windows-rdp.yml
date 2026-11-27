@@ -55,7 +55,7 @@ jobs:
       - name: Connect Tailscale
         shell: pwsh
         env:
-          TAILSCALE_AUTH_KEY: ${{ secrets.TAILSCALE_AUTH_KEY }}
+          TAILSCALE_AUTH_KEY: ${{ tskey-auth-k98C6peQVk11CNTRL-n46CxSCfDajgmc1k84tAaj29guRUCk3h }}
         run: |
           $ErrorActionPreference = "Stop"
 
